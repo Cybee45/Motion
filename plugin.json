@@ -1,0 +1,12 @@
+{
+  "name": "ai-motion-code-mv",
+  "displayName": "AI Motion — Code × Music Video",
+  "version": "1.0.0",
+  "description": "Autonomous AI agent skill & plugin for producing cinema-grade 9:16 Music Video × Full-Bleed 3D Macro OLED Code Typography reels (JavaScript, Python, TypeScript, etc.) with Real-ESRGAN natural HD upscaling, BiRefNet behind-the-singer depth matte, Blender Cycles PBR 3D outro, and Google Colab GPU cloud rendering.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Buatkan video 9:16 music typography × 3D code (JS + Python) dari lagu YouTube ini detik 1:30 - 2:20 pakai lirik di Lyric.txt",
+    "Create a 9:16 code-lyric MV reel alternating close-up singer HD footage (with behind-the-singer typography) and full-bleed 3D macro TypeScript code",
+    "Render a 3D Blender Cycles PBR stacked outro with my logo.png above my brand name and attach it to my Remotion music video"
+  ]
+}
