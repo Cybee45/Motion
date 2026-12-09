@@ -1,6 +1,9 @@
 # AI Motion — Code × Music Video Rules
 
-When building Music Video × 3D Code Typography motion graphics with this skill:
+When building motion graphics, product promos, or Music Video × 3D Code Typography videos with this plugin:
+
+0. **Mandatory Phase 0 — Brainstorming & Planning First (NEVER SKIP)**
+   - Before writing any Remotion/Blender/SFX code on a new motion request, ALWAYS run **Phase 0 Pre-Production** (`skills/motion-preproduction-gate/SKILL.md`): (a) dissect reference videos visually (dense frame grid) & acoustically (transient/frequency spectrum), (b) audit project assets while elevating ordinary UI into flagship motion design and strictly redacting any client names/NIMs/private footers, (c) present a timecoded Storyboard + Anti-Bot Organic Audio Blueprint, and (d) pause for user confirmation before implementation or rendering.
 
 1. **Strictly Frame-Driven & Deterministic (Remotion)**
    - Drive every motion from `useCurrentFrame()` and `useVideoConfig()` via `interpolate()`, `spring()`, and `Easing`.

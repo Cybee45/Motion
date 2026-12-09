@@ -56,10 +56,11 @@ Banyak generator video AI menghasilkan tampilan kaku seperti slide PPT/Canva ata
 
 ```mermaid
 flowchart LR
-    A["1. Source MV + Lyric.txt\n(yt-dlp + stable-ts Forced Align)"] --> B["2. Natural HD & Matte\n(Real-ESRGAN dn=0.25 + BiRefNet VP9 Alpha)"]
-    B --> C["3. Tactile SFX & 3D Outro\n(NumPy WAV Synth + Blender Cycles 3-Pass)"]
-    C --> D["4. Remotion Composition\n(FullBleedCodeStage + EditorialMVLyrics)"]
-    D --> E["5. Mandatory QA\n(tsc + eslint + 12 Keyframe Visual Check)"]
+    P0["0. Mandatory Pre-Production\n(Forensic Ref + Asset Audit + Plan Approval)"] --> A["1. Source Media & Alignment\n(Brand Assets / MV + Forced Align)"]
+    A --> B["2. Visual Upgrade & Matte\n(Real-ESRGAN / BiRefNet / 3D / Privacy Crop)"]
+    B --> C["3. Organic Anti-Bot Audio\n(Physical-Modeling Foley + Mastering)"]
+    C --> D["4. Remotion 30/60fps Build\n(Zero PPT · Speed-Graph Physics)"]
+    D --> E["5. Mandatory Visual QA\n(tsc + 12 Keyframe Visual Check)"]
     E --> F["6. Final 1080p Render\n(Local or Detached Colab GPU + ffprobe)"]
 ```
 
@@ -167,6 +168,8 @@ Motion/
 │       ├── demo_v2_showcase.jpg                 # Strip showcase 6 frame kunci dari v2
 │       └── demo_v2_preview.gif                  # Preview animasi ringan dari v2
 └── skills/
+    ├── motion-preproduction-gate/
+    │   └── SKILL.md                           # Gerbang wajib Phase 0: Brainstorming & Planning sebelum coding motion
     └── ai-motion-code-mv/
         ├── SKILL.md                           # Instruksi inti otonom untuk AI Agent (6 fase lengkap)
         ├── references/

@@ -14,10 +14,14 @@ Use this skill whenever a user asks to produce a **Music Video × Code Typograph
 
 ---
 
-## Phase 0 — Gather User Intent (Only Ask What's Missing!)
+## Phase 0 — Mandatory Brainstorming & Planning Gate (NEVER SKIP)
 
-Before building, confirm these inputs (infer sensible defaults when obvious; ask concisely only if critical details are missing):
+Before writing any code or rendering, ALWAYS complete Pre-Production first (see also bundled `skills/motion-preproduction-gate/SKILL.md`):
+1. **Forensic Reference Dissection:** If references are provided, inspect dense frame contact sheets AND audio transient/spectrum profiles (visual speed-graph physics + organic anti-bot foley textures).
+2. **Brand / Source & Privacy-Safe Asset Audit:** Gather Song/MV source, ground-truth `Lyric.txt`, framing check, and any project deliverables (strictly redacting client names, NIMs, personal IDs, or private footers).
+3. **Storyboard & Organic Sound Plan:** Draft a timecoded Act-by-Act visual, transition, and audio cue blueprint—and **pause for explicit user confirmation** on creative choices before implementing:
 
+Key inputs to align during Phase 0:
 1. **Song / MV Source:** YouTube URL (or local `.mp4`/`.mp3`) + exact time window (e.g., `2:11 – 3:01`).
 2. **Ground-Truth Lyrics:** Path to `Lyric.txt` or pasted lyrics. *(Strongly prefer official lyrics over blind ASR—heavy instruments cause Whisper to mishear lines!)*
 3. **Code Language(s) & Style:** e.g., `JavaScript + Python`, `TypeScript`, `Rust`, `Go`, `C++`, etc.
